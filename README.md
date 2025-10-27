@@ -42,7 +42,7 @@ Uses the Facade to interact with the subsystem without knowing its internal comp
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/yasith-1/facade-design-pattern.git
    cd facade-pattern
    ```
 
